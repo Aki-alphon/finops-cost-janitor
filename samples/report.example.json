@@ -1,0 +1,67 @@
+{
+  "scan_timestamp": "2026-05-21T10:43:52.923139Z",
+  "account_id": "123456789012",
+  "region": "us-east-1",
+  "summary": {
+    "total_orphans": 4,
+    "estimated_monthly_waste_usd": 13.3
+  },
+  "findings": [
+    {
+      "resource_id": "vol-6aac0e4e69001a48f",
+      "resource_type": "ebs_volume",
+      "reason": "unattached",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 1.0,
+      "tags": {
+        "Project": "NimbusKart",
+        "Environment": "staging",
+        "Owner": "FinOps"
+      },
+      "suggested_action": "delete",
+      "safe_to_auto_delete": false
+    },
+    {
+      "resource_id": "vol-e16815a71eae16b6f",
+      "resource_type": "ebs_volume",
+      "reason": "unattached",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 5.0,
+      "tags": {
+        "Project": "NimbusKart",
+        "Environment": "staging",
+        "Owner": "FinOps"
+      },
+      "suggested_action": "delete",
+      "safe_to_auto_delete": false
+    },
+    {
+      "resource_id": "eipalloc-8de1c3fae951164ec",
+      "resource_type": "elastic_ip",
+      "reason": "unassociated",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 3.65,
+      "tags": {
+        "Project": "NimbusKart",
+        "Environment": "staging",
+        "Owner": "FinOps"
+      },
+      "suggested_action": "delete",
+      "safe_to_auto_delete": true
+    },
+    {
+      "resource_id": "eipalloc-e8de1f96abd576e29",
+      "resource_type": "elastic_ip",
+      "reason": "unassociated and missing_required_tags(Environment,Owner)",
+      "age_days": 0,
+      "estimated_monthly_cost_usd": 3.65,
+      "tags": {
+        "Project": "NimbusKart",
+        "Environment": null,
+        "Owner": null
+      },
+      "suggested_action": "delete",
+      "safe_to_auto_delete": true
+    }
+  ]
+}
