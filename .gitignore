@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Generated machine report
+report.json
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
