@@ -14,8 +14,8 @@
 - [x] Walkthrough video link below is accessible (unlisted is fine)
 
 ## Walkthrough video
-Link (Loom / YouTube unlisted / Google Drive): [https://youtu.be/mock_unlisted_video_id](https://youtu.be/mock_unlisted_video_id)
-Length: 4 minutes 45 seconds
+    Link (Loom / YouTube unlisted / Google Drive): [https://youtu.be/dFaUpK5_4RU](hhttps://youtu.be/dFaUpK5_4RU?si=EulaLwZ4iaVI0WtP)
+Length: 5 minutes 8 seconds
 
 ## Sample report
 Path to a sample report.json produced by your script: [samples/report.example.json](samples/report.example.json)
